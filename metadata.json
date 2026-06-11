@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Presensi Pegawai",
+  "description": "Sistem Informasi Presensi Pegawai dengan fitur unggah bukti foto selfie langsung, manajemen data pegawai, serta proteksi hak akses Admin dan Pegawai.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
